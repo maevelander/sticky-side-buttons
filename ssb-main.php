@@ -147,10 +147,10 @@ class ssb_main {
 			array(), 
 			$plugin_version 
 		);
-		// Use latest FontAwesome 6.7.2 from CDN for better performance and updates
+		// Served from this site, so visitors' browsers don't contact another server.
 		wp_enqueue_style( 
 			'ssb-fontawesome', 
-			'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css', 
+			plugins_url( 'assets/fontawesome/css/all.min.css', __FILE__ ), 
 			array(), 
 			'6.7.2' 
 		);
@@ -225,10 +225,10 @@ class ssb_main {
 			array(), 
 			$plugin_version 
 		);
-		// Use latest FontAwesome 6.7.2 from CDN for better performance and updates
+		// Served from this site, so visitors' browsers don't contact another server.
 		wp_enqueue_style( 
 			'ssb-fontawesome-frontend', 
-			'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css', 
+			plugins_url( 'assets/fontawesome/css/all.min.css', __FILE__ ), 
 			array(), 
 			'6.7.2' 
 		);
